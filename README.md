@@ -4,8 +4,6 @@
 
 Jobberoo is a modern, social media-style job portal designed for quick, local task postings. It connects people who need help with everyday jobs to local workers in a simple, user-friendly interface. The platform enables seamless job posting, applications, and hiring processes in a community-oriented environment.
 
-## Key Features
-
 ### User Management
 
 - **User Authentication**: Secure login and signup with JWT authentication
